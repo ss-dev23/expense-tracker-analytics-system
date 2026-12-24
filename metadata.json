@@ -1,0 +1,6 @@
+{
+  "name": "Expense Tracker & Analytics System",
+  "description": "Python, SQLite, Pandas, Matplotlib, Streamlit, and ReportLab expense tracking system with an interactive web companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
